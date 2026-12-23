@@ -1,0 +1,2347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f5ee">
+  <meta name="description" content="BrajWebGro is a digital marketing agency in Mathura offering website development, SEO, logo design, social media and Google Ads for Mathura and Vrindavan.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Digital Marketing Agency in Mathura | BrajWebGro">
+  <meta property="og:description" content="BrajWebGro is a digital marketing agency in Mathura offering website development, SEO, logo design, social media and Google Ads for Mathura and Vrindavan.">
+  <meta property="og:locale" content="en_IN">
+  <title>Digital Marketing Agency in Mathura | BrajWebGro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.pexels.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <style>
+    :root {
+      --paper: #f8f5ee;
+      --paper-deep: #f1ece2;
+      --ink: #1d3028;
+      --forest: #17362d;
+      --forest-dark: #102a22;
+      --muted: #69736a;
+      --line: #ded9cf;
+      --saffron: #e7ad68;
+      --saffron-light: #f2c47b;
+      --white: #fffdf8;
+      --serif: "Fraunces", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 92px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    button,
+    a,
+    summary {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid #c87a3c;
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: fixed;
+      z-index: 100;
+      top: 10px;
+      left: 10px;
+      padding: 10px 15px;
+      transform: translateY(-160%);
+      border-radius: 4px;
+      color: var(--white);
+      background: var(--forest-dark);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      position: absolute;
+      z-index: 30;
+      top: 0;
+      left: 0;
+      display: flex;
+      width: 100%;
+      min-height: 82px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 26px;
+      padding: 15px clamp(24px, 5.6vw, 82px);
+      color: var(--white);
+      transition: background-color 220ms ease, color 220ms ease, box-shadow 220ms ease, backdrop-filter 220ms ease;
+    }
+
+    .site-header.is-scrolled {
+      position: fixed;
+      color: var(--ink);
+      background: rgb(248 245 238 / 94%);
+      box-shadow: 0 1px 0 rgb(29 48 40 / 9%);
+      backdrop-filter: blur(14px);
+    }
+
+    .header-brand {
+      display: inline-flex;
+      flex: 0 0 auto;
+      align-items: center;
+      gap: 9px;
+      font-size: 1.18rem;
+      font-weight: 700;
+      letter-spacing: -0.055em;
+      line-height: 1;
+    }
+
+    .brand-symbol {
+      width: 29px;
+      height: 29px;
+      flex: 0 0 auto;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(20px, 3vw, 39px);
+      margin-left: auto;
+    }
+
+    .site-nav a {
+      position: relative;
+      padding-block: 7px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: rgb(255 253 248 / 86%);
+      transition: color 180ms ease;
+    }
+
+    .site-header.is-scrolled .site-nav a {
+      color: #46544b;
+    }
+
+    .site-nav a::after {
+      position: absolute;
+      right: 0;
+      bottom: 1px;
+      left: 0;
+      height: 1px;
+      transform: scaleX(0);
+      transform-origin: left;
+      background: currentColor;
+      content: "";
+      transition: transform 180ms ease;
+    }
+
+    .site-nav a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-cta {
+      display: inline-flex;
+      min-height: 42px;
+      flex: 0 0 auto;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 0 15px;
+      border: 1px solid rgb(255 253 248 / 55%);
+      border-radius: 3px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: color 180ms ease, border-color 180ms ease, background-color 180ms ease;
+    }
+
+    .header-cta:hover {
+      color: var(--ink);
+      border-color: var(--saffron-light);
+      background: var(--saffron-light);
+    }
+
+    .site-header.is-scrolled .header-cta {
+      border-color: var(--forest);
+      color: var(--white);
+      background: var(--forest);
+    }
+
+    .site-header.is-scrolled .header-cta:hover {
+      border-color: #295344;
+      background: #295344;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgb(255 253 248 / 48%);
+      border-radius: 3px;
+      color: inherit;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .menu-lines,
+    .menu-lines::before,
+    .menu-lines::after {
+      position: relative;
+      display: block;
+      width: 17px;
+      height: 1.5px;
+      background: currentColor;
+      transition: transform 180ms ease;
+    }
+
+    .menu-lines::before,
+    .menu-lines::after {
+      position: absolute;
+      left: 0;
+      content: "";
+    }
+
+    .menu-lines::before {
+      transform: translateY(-5px);
+    }
+
+    .menu-lines::after {
+      transform: translateY(5px);
+    }
+
+    .nav-open .menu-lines {
+      background: transparent;
+    }
+
+    .nav-open .menu-lines::before {
+      transform: rotate(45deg);
+    }
+
+    .nav-open .menu-lines::after {
+      transform: rotate(-45deg);
+    }
+
+    .hero {
+      position: relative;
+      display: flex;
+      min-height: 100svh;
+      align-items: center;
+      overflow: hidden;
+      isolation: isolate;
+      padding: 125px 0 72px;
+      color: var(--white);
+      background: var(--forest-dark);
+    }
+
+    .hero-photo {
+      position: absolute;
+      z-index: -2;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 54%;
+      animation: slow-zoom 28s ease-in-out infinite alternate;
+    }
+
+    .hero::before {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgb(12 32 25 / 91%) 0%, rgb(15 34 27 / 82%) 39%, rgb(16 34 27 / 62%) 72%, rgb(14 31 24 / 67%) 100%),
+        linear-gradient(0deg, rgb(12 29 23 / 57%) 0%, transparent 46%);
+      content: "";
+    }
+
+    .hero-inner {
+      display: grid;
+      width: min(1240px, calc(100% - 48px));
+      align-items: center;
+      grid-template-columns: minmax(0, 1.06fr) minmax(350px, 0.94fr);
+      gap: clamp(40px, 6vw, 88px);
+      margin-inline: auto;
+    }
+
+    .hero-copy {
+      max-width: 640px;
+    }
+
+    .hero-wordmark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--white);
+      font-family: var(--serif);
+      font-size: clamp(2.85rem, 5vw, 4.15rem);
+      font-weight: 600;
+      letter-spacing: -0.075em;
+      line-height: 1.02;
+    }
+
+    .hero-wordmark svg {
+      width: 23px;
+      height: 23px;
+      flex: 0 0 auto;
+      margin-top: 8px;
+      color: var(--saffron-light);
+    }
+
+    .hero-kicker,
+    .section-kicker {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 22px 0 14px;
+      color: rgb(255 253 248 / 77%);
+      font-size: 0.73rem;
+      font-weight: 600;
+      letter-spacing: 0.13em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+
+    .kicker-dot {
+      width: 7px;
+      height: 7px;
+      flex: 0 0 auto;
+      border-radius: 50%;
+      background: var(--saffron-light);
+    }
+
+    .hero h1 {
+      max-width: 620px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(2.6rem, 4.55vw, 3.85rem);
+      font-weight: 500;
+      letter-spacing: -0.062em;
+      line-height: 1.06;
+    }
+
+    .hero h1 em {
+      color: var(--saffron-light);
+      font-weight: 500;
+    }
+
+    .hero-intro {
+      max-width: 510px;
+      margin: 21px 0 0;
+      color: rgb(255 253 248 / 82%);
+      font-size: clamp(0.98rem, 1.35vw, 1.08rem);
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+      margin-top: 29px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 51px;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      padding: 0 19px;
+      border: 1px solid transparent;
+      border-radius: 3px;
+      font-size: 0.91rem;
+      font-weight: 600;
+      line-height: 1.2;
+      transition: transform 180ms ease, color 180ms ease, border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button svg {
+      width: 17px;
+      height: 17px;
+      flex: 0 0 auto;
+      transition: transform 180ms ease;
+    }
+
+    .button:hover svg {
+      transform: translateX(3px);
+    }
+
+    .button-primary {
+      color: var(--ink);
+      background: var(--saffron-light);
+    }
+
+    .button-primary:hover {
+      background: #f8d18b;
+      box-shadow: 0 7px 22px rgb(0 0 0 / 12%);
+    }
+
+    .button-secondary {
+      border-color: rgb(255 253 248 / 47%);
+      color: var(--white);
+      background: rgb(255 255 255 / 5%);
+    }
+
+    .button-secondary:hover {
+      border-color: rgb(255 253 248 / 80%);
+      background: rgb(255 255 255 / 12%);
+    }
+
+    .search-preview {
+      width: min(100%, 505px);
+      justify-self: end;
+      overflow: hidden;
+      border: 0;
+      color: #252b29;
+      background: #fff;
+      animation: preview-arrive 900ms 220ms cubic-bezier(0.18, 0.78, 0.26, 1) both;
+    }
+
+    .preview-chrome {
+      display: grid;
+      min-height: 39px;
+      align-items: center;
+      grid-template-columns: 54px 1fr 80px;
+      padding: 0 13px;
+      border-bottom: 1px solid #e9e9e7;
+      color: #717975;
+      background: #f8f8f6;
+      font-size: 0.62rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .preview-dots {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .preview-dots span {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #d8d8d3;
+    }
+
+    .preview-chrome-label {
+      justify-self: end;
+      color: #838980;
+      font-size: 0.56rem;
+      letter-spacing: 0.08em;
+    }
+
+    .preview-body {
+      padding: 19px 22px 21px;
+    }
+
+    .search-wordmark {
+      width: max-content;
+      margin: 0 auto 13px;
+      font-family: Arial, sans-serif;
+      font-size: 1.34rem;
+      font-weight: 600;
+      letter-spacing: -0.08em;
+      line-height: 1;
+    }
+
+    .search-wordmark span:nth-child(1),
+    .search-wordmark span:nth-child(4) {
+      color: #4285f4;
+    }
+
+    .search-wordmark span:nth-child(2),
+    .search-wordmark span:nth-child(6) {
+      color: #ea4335;
+    }
+
+    .search-wordmark span:nth-child(3) {
+      color: #fbbc05;
+    }
+
+    .search-wordmark span:nth-child(5) {
+      color: #34a853;
+    }
+
+    .search-field {
+      display: flex;
+      min-height: 37px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 12px;
+      border: 1px solid #e3e5e2;
+      border-radius: 20px;
+      color: #454c47;
+      font-size: 0.72rem;
+    }
+
+    .search-field span {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .search-field svg {
+      width: 15px;
+      height: 15px;
+      flex: 0 0 auto;
+      color: #4285f4;
+    }
+
+    .result-context {
+      margin: 12px 0 7px;
+      color: #747b76;
+      font-size: 0.65rem;
+    }
+
+    .search-listing {
+      display: grid;
+      grid-template-columns: 94px minmax(0, 1fr);
+      gap: 15px;
+      padding-top: 13px;
+      border-top: 1px solid #ededeb;
+    }
+
+    .listing-photo {
+      width: 94px;
+      height: 102px;
+      overflow: hidden;
+      border-radius: 3px;
+      background: #e8e1d5;
+    }
+
+    .listing-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .listing-copy {
+      align-self: center;
+      min-width: 0;
+    }
+
+    .listing-label {
+      margin: 0 0 2px;
+      color: #68766b;
+      font-size: 0.58rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .listing-title {
+      overflow: hidden;
+      margin: 0;
+      color: #1958ad;
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.4;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .listing-type {
+      margin: 2px 0 5px;
+      color: #626862;
+      font-size: 0.67rem;
+      line-height: 1.4;
+    }
+
+    .listing-description {
+      margin: 0;
+      color: #565d58;
+      font-size: 0.68rem;
+      line-height: 1.48;
+    }
+
+    .listing-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 8px;
+      color: #1763be;
+      font-size: 0.66rem;
+      font-weight: 500;
+    }
+
+    .services-section {
+      padding: 112px 0 120px;
+    }
+
+    .section-kicker {
+      margin: 0 0 19px;
+      color: #7a6a4f;
+      font-size: 0.7rem;
+    }
+
+    .section-kicker .kicker-dot {
+      background: #c98549;
+    }
+
+    .section-intro {
+      display: grid;
+      align-items: end;
+      grid-template-columns: 1fr 0.88fr;
+      column-gap: 60px;
+      row-gap: 18px;
+      margin-bottom: 50px;
+    }
+
+    .section-intro .section-kicker {
+      grid-column: 1 / -1;
+      margin-bottom: -7px;
+    }
+
+    .section-intro h2,
+    .process-heading h2,
+    .contact-heading h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 4.1vw, 3.65rem);
+      font-weight: 500;
+      letter-spacing: -0.055em;
+      line-height: 1.08;
+    }
+
+    .section-intro h2 em {
+      color: #aa6744;
+      font-weight: 500;
+    }
+
+    .section-lead {
+      max-width: 430px;
+      margin: 0;
+      color: #59645c;
+      font-size: 1.02rem;
+      line-height: 1.75;
+    }
+
+    .audience-line {
+      grid-column: 1 / -1;
+      max-width: 980px;
+      margin: 5px 0 0;
+      padding-top: 17px;
+      border-top: 1px solid var(--line);
+      color: #5d675e;
+      font-size: 0.89rem;
+      line-height: 1.7;
+    }
+
+    .audience-line strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: clamp(28px, 6vw, 85px);
+    }
+
+    .service-item {
+      display: grid;
+      min-height: 128px;
+      align-items: start;
+      grid-template-columns: 35px minmax(0, 1fr) 20px;
+      gap: 12px;
+      padding: 22px 0 20px;
+      border-top: 1px solid var(--line);
+      transition: padding-left 200ms ease;
+    }
+
+    .service-item:hover {
+      padding-left: 5px;
+    }
+
+    .service-number {
+      padding-top: 4px;
+      color: #a8754e;
+      font-size: 0.73rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+    }
+
+    .service-copy h3 {
+      margin: 0 0 5px;
+      color: var(--ink);
+      font-size: 1.12rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.4;
+    }
+
+    .service-copy p {
+      max-width: 385px;
+      margin: 0;
+      color: #687168;
+      font-size: 0.89rem;
+      line-height: 1.6;
+    }
+
+    .service-arrow {
+      width: 17px;
+      height: 17px;
+      margin-top: 5px;
+      color: #85897f;
+      transition: color 180ms ease, transform 180ms ease;
+    }
+
+    .service-item:hover .service-arrow {
+      transform: translate(2px, -2px);
+      color: #a35f3c;
+    }
+
+    .process-section {
+      padding: 106px 0 112px;
+      color: var(--white);
+      background: var(--forest);
+    }
+
+    .process-heading {
+      display: grid;
+      align-items: end;
+      grid-template-columns: 1fr 0.72fr;
+      gap: 50px;
+      margin-bottom: 62px;
+    }
+
+    .process-heading .section-kicker {
+      grid-column: 1 / -1;
+      margin-bottom: -31px;
+      color: #dcc39d;
+    }
+
+    .process-heading h2 {
+      max-width: 690px;
+      color: var(--white);
+    }
+
+    .process-heading p {
+      max-width: 385px;
+      margin: 0 0 4px;
+      color: rgb(255 253 248 / 72%);
+      font-size: 0.98rem;
+      line-height: 1.75;
+    }
+
+    .process-steps {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 24px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .process-steps::before {
+      position: absolute;
+      top: 15px;
+      right: 2px;
+      left: 2px;
+      height: 1px;
+      background: rgb(255 253 248 / 25%);
+      content: "";
+    }
+
+    .process-steps li {
+      position: relative;
+      padding-top: 43px;
+    }
+
+    .step-number {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: grid;
+      width: 31px;
+      height: 31px;
+      place-items: center;
+      border: 1px solid rgb(242 196 123 / 66%);
+      border-radius: 50%;
+      color: var(--saffron-light);
+      background: var(--forest);
+      font-size: 0.67rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .process-steps h3 {
+      margin: 0 0 7px;
+      color: var(--white);
+      font-family: var(--serif);
+      font-size: 1.48rem;
+      font-weight: 500;
+      letter-spacing: -0.035em;
+    }
+
+    .process-steps p {
+      max-width: 190px;
+      margin: 0;
+      color: rgb(255 253 248 / 68%);
+      font-size: 0.86rem;
+      line-height: 1.65;
+    }
+
+    .plans-section {
+      padding: 112px 0 118px;
+    }
+
+    .plans-heading {
+      max-width: 690px;
+      margin-bottom: 45px;
+    }
+
+    .plans-heading h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(2.5rem, 4.4vw, 3.8rem);
+      font-weight: 500;
+      letter-spacing: -0.06em;
+      line-height: 1.06;
+    }
+
+    .plans-heading p:last-child {
+      max-width: 570px;
+      margin: 15px 0 0;
+      color: #667066;
+      font-size: 0.98rem;
+      line-height: 1.7;
+    }
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 17px;
+      align-items: stretch;
+    }
+
+    .plan-card {
+      display: flex;
+      min-height: 100%;
+      flex-direction: column;
+      padding: 29px 27px 26px;
+      border: 1px solid #ddd8ce;
+      border-radius: 5px;
+      background: rgb(255 253 248 / 44%);
+      transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-5px);
+      border-color: #a5ad9e;
+      background: var(--white);
+      box-shadow: 0 17px 44px rgb(40 48 40 / 8%);
+    }
+
+    .plan-eyebrow {
+      margin: 0 0 7px;
+      color: #8d704f;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .plan-card h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 500;
+      letter-spacing: -0.05em;
+      line-height: 1.2;
+    }
+
+    .plan-description {
+      min-height: 50px;
+      margin: 8px 0 18px;
+      color: #6a746a;
+      font-size: 0.87rem;
+      line-height: 1.55;
+    }
+
+    .plan-divider {
+      height: 1px;
+      margin-bottom: 18px;
+      background: var(--line);
+    }
+
+    .plan-includes {
+      display: grid;
+      gap: 12px;
+      margin: 0 0 25px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .plan-includes li {
+      position: relative;
+      padding-left: 19px;
+      color: #4d594f;
+      font-size: 0.86rem;
+      line-height: 1.5;
+    }
+
+    .plan-includes li::before {
+      position: absolute;
+      top: 0.6em;
+      left: 1px;
+      width: 7px;
+      height: 7px;
+      border: 1px solid #ae8052;
+      border-radius: 50%;
+      content: "";
+    }
+
+    .plan-cta {
+      display: inline-flex;
+      min-height: 47px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      margin-top: auto;
+      padding: 0 13px;
+      border: 1px solid #9ba397;
+      border-radius: 3px;
+      color: var(--forest);
+      font-size: 0.87rem;
+      font-weight: 600;
+      transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+    }
+
+    .plan-cta svg {
+      width: 16px;
+      height: 16px;
+      transition: transform 180ms ease;
+    }
+
+    .plan-cta:hover {
+      border-color: var(--forest);
+      color: var(--white);
+      background: var(--forest);
+    }
+
+    .plan-cta:hover svg {
+      transform: translateX(3px);
+    }
+
+    .plans-note {
+      margin: 18px 0 0;
+      color: #73796f;
+      font-size: 0.79rem;
+      line-height: 1.6;
+    }
+
+    .first-story {
+      overflow: hidden;
+      padding: 78px 0 82px;
+      background: #e6b476;
+    }
+
+    .story-inner {
+      display: grid;
+      align-items: center;
+      grid-template-columns: 1.05fr 0.78fr;
+      gap: clamp(40px, 8vw, 110px);
+    }
+
+    .story-inner .section-kicker {
+      margin-bottom: 15px;
+      color: #64553f;
+    }
+
+    .story-inner .section-kicker .kicker-dot {
+      background: var(--forest);
+    }
+
+    .story-inner h2 {
+      max-width: 590px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(2.8rem, 5.3vw, 4.8rem);
+      font-weight: 500;
+      letter-spacing: -0.065em;
+      line-height: 0.99;
+    }
+
+    .story-copy p {
+      max-width: 440px;
+      margin: 0 0 21px;
+      color: #4d4a3e;
+      font-size: 0.97rem;
+      line-height: 1.76;
+    }
+
+    .story-cta {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      gap: 11px;
+      padding: 0 16px;
+      border-radius: 3px;
+      color: var(--white);
+      background: var(--forest);
+      font-size: 0.87rem;
+      font-weight: 600;
+      transition: transform 180ms ease, background-color 180ms ease;
+    }
+
+    .story-cta:hover {
+      transform: translateY(-2px);
+      background: #244b3d;
+    }
+
+    .story-cta svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .contact-section {
+      padding: 110px 0 120px;
+    }
+
+    .contact-heading {
+      max-width: 760px;
+      margin-bottom: 46px;
+    }
+
+    .contact-heading h2 {
+      max-width: 740px;
+    }
+
+    .contact-heading > p:last-child {
+      max-width: 580px;
+      margin: 15px 0 0;
+      color: #667066;
+      font-size: 0.98rem;
+      line-height: 1.7;
+    }
+
+    .contact-layout {
+      display: grid;
+      align-items: start;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: clamp(35px, 6.3vw, 88px);
+    }
+
+    .faq-column h3,
+    .form-panel h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.65rem;
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      line-height: 1.25;
+    }
+
+    .faq-list {
+      margin-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq-item summary {
+      display: flex;
+      min-height: 60px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 13px 0;
+      color: var(--ink);
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.5;
+      list-style: none;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-symbol {
+      display: grid;
+      width: 24px;
+      height: 24px;
+      flex: 0 0 auto;
+      place-items: center;
+      color: #926c46;
+      font-size: 1.2rem;
+      font-weight: 400;
+      transition: transform 180ms ease;
+    }
+
+    .faq-item[open] .faq-symbol {
+      transform: rotate(45deg);
+    }
+
+    .faq-item p {
+      max-width: 510px;
+      margin: -1px 28px 18px 0;
+      color: #667066;
+      font-size: 0.86rem;
+      line-height: 1.75;
+    }
+
+    .contact-direct {
+      display: grid;
+      gap: 9px;
+      margin-top: 30px;
+      padding-top: 21px;
+      border-top: 1px solid var(--line);
+    }
+
+    .contact-direct-label {
+      margin: 0 0 2px;
+      color: #70776d;
+      font-size: 0.78rem;
+    }
+
+    .contact-direct a {
+      width: fit-content;
+      color: var(--forest);
+      font-size: 0.91rem;
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: #a5aa9d;
+      text-underline-offset: 4px;
+      transition: text-decoration-color 180ms ease;
+    }
+
+    .contact-direct a:hover {
+      text-decoration-color: #8d613a;
+    }
+
+    .form-panel {
+      padding: clamp(22px, 3.5vw, 37px);
+      border: 1px solid #e1dcd2;
+      border-radius: 5px;
+      background: var(--white);
+    }
+
+    .form-panel > p {
+      margin: 8px 0 23px;
+      color: #6e776d;
+      font-size: 0.86rem;
+      line-height: 1.6;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .form-field {
+      display: grid;
+      gap: 6px;
+      margin-bottom: 15px;
+    }
+
+    .form-field label {
+      color: #39483f;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      min-height: 45px;
+      padding: 10px 12px;
+      border: 1px solid #d9d9d1;
+      border-radius: 3px;
+      color: var(--ink);
+      background: #fffefa;
+      font-size: 0.87rem;
+      transition: border-color 180ms ease, box-shadow 180ms ease;
+    }
+
+    .form-field input::placeholder,
+    .form-field textarea::placeholder {
+      color: #8d938b;
+      opacity: 1;
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      border-color: #728476;
+      box-shadow: 0 0 0 3px rgb(23 54 45 / 9%);
+      outline: none;
+    }
+
+    .form-field textarea {
+      min-height: 94px;
+      resize: vertical;
+    }
+
+    .form-hint {
+      margin: -2px 0 16px;
+      color: #788075;
+      font-size: 0.74rem;
+      line-height: 1.55;
+    }
+
+    .form-submit {
+      display: inline-flex;
+      min-height: 49px;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      padding: 0 17px;
+      border: 0;
+      border-radius: 3px;
+      color: var(--white);
+      background: var(--forest);
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: transform 180ms ease, background-color 180ms ease;
+    }
+
+    .form-submit:hover {
+      transform: translateY(-2px);
+      background: #244b3d;
+    }
+
+    .form-submit svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .form-status {
+      min-height: 1.4em;
+      margin: 11px 0 0;
+      color: #4d6857;
+      font-size: 0.79rem;
+    }
+
+    .site-footer {
+      padding: 34px 0 27px;
+      color: rgb(255 253 248 / 83%);
+      background: var(--forest-dark);
+    }
+
+    .footer-main {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 26px;
+      padding-bottom: 27px;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--white);
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: -0.06em;
+    }
+
+    .footer-brand .brand-symbol {
+      width: 26px;
+      height: 26px;
+      color: var(--saffron-light);
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 19px;
+      color: rgb(255 253 248 / 71%);
+      font-size: 0.81rem;
+    }
+
+    .footer-nav a:hover {
+      color: var(--saffron-light);
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 18px;
+      border-top: 1px solid rgb(255 253 248 / 15%);
+      color: rgb(255 253 248 / 61%);
+      font-size: 0.75rem;
+    }
+
+    .footer-bottom p {
+      margin: 0;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      z-index: 25;
+      right: 22px;
+      bottom: 21px;
+      display: inline-flex;
+      min-height: 54px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 17px;
+      border: 1px solid rgb(255 255 255 / 26%);
+      border-radius: 40px;
+      color: #fff;
+      background: #1f7556;
+      box-shadow: 0 8px 26px rgb(14 38 28 / 25%);
+      font-size: 0.86rem;
+      font-weight: 600;
+      animation: float-gently 4.5s ease-in-out infinite;
+      transition: transform 180ms ease, background-color 180ms ease;
+    }
+
+    .floating-whatsapp:hover {
+      transform: translateY(-3px);
+      background: #195d45;
+      animation-play-state: paused;
+    }
+
+    .floating-whatsapp svg {
+      width: 22px;
+      height: 22px;
+      flex: 0 0 auto;
+    }
+
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+
+    .motion-ready .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 650ms ease, transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    .motion-ready .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .motion-ready .plan-card.reveal {
+      transition: opacity 650ms ease, transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+    }
+
+    .motion-ready .plan-card.reveal.is-visible:hover {
+      transform: translateY(-5px);
+    }
+
+    .motion-ready .service-item.reveal {
+      transition: opacity 650ms ease, transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1), padding-left 200ms ease;
+    }
+
+    .services-grid .service-item:nth-child(even),
+    .process-steps li:nth-child(even) {
+      transition-delay: 80ms;
+    }
+
+    @keyframes slow-zoom {
+      from { transform: scale(1); }
+      to { transform: scale(1.055); }
+    }
+
+    @keyframes hero-rise {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes preview-arrive {
+      from { opacity: 0; transform: translateY(20px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes float-gently {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-3px); }
+    }
+
+    @media (min-width: 901px) {
+      .hero-copy > * {
+        animation: hero-rise 720ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+      }
+
+      .hero-copy > :nth-child(1) { animation-delay: 80ms; }
+      .hero-copy > :nth-child(2) { animation-delay: 150ms; }
+      .hero-copy > :nth-child(3) { animation-delay: 230ms; }
+      .hero-copy > :nth-child(4) { animation-delay: 320ms; }
+      .hero-copy > :nth-child(5) { animation-delay: 410ms; }
+    }
+
+    @media (max-width: 900px) {
+      .site-header {
+        min-height: 74px;
+      }
+
+      .site-nav {
+        position: absolute;
+        top: calc(100% - 1px);
+        right: 20px;
+        left: 20px;
+        display: none;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0;
+        margin: 0;
+        padding: 7px 18px 12px;
+        border: 1px solid #e5e0d6;
+        border-radius: 4px;
+        color: var(--ink);
+        background: var(--paper);
+        box-shadow: 0 12px 28px rgb(19 40 31 / 12%);
+      }
+
+      .nav-open .site-nav {
+        display: flex;
+      }
+
+      .site-nav a,
+      .site-header .site-nav a,
+      .site-header.is-scrolled .site-nav a {
+        padding: 12px 0;
+        border-bottom: 1px solid #e7e2d9;
+        color: var(--ink);
+        font-size: 0.94rem;
+      }
+
+      .site-nav a:last-child {
+        border-bottom: 0;
+      }
+
+      .site-nav a::after {
+        display: none;
+      }
+
+      .header-cta {
+        margin-left: auto;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+        flex: 0 0 auto;
+      }
+
+      .site-header.is-scrolled .menu-toggle {
+        border-color: #c9cdc4;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 0;
+      }
+
+      .hero-photo {
+        object-position: center 52%;
+      }
+
+      .hero::before {
+        background:
+          linear-gradient(90deg, rgb(12 32 25 / 88%) 0%, rgb(15 34 27 / 77%) 55%, rgb(14 31 24 / 74%) 100%),
+          linear-gradient(0deg, rgb(12 29 23 / 60%) 0%, transparent 55%);
+      }
+
+      .hero-inner {
+        width: min(660px, calc(100% - 48px));
+        grid-template-columns: minmax(0, 1fr);
+        gap: 38px;
+        padding-top: 126px;
+        padding-bottom: 64px;
+      }
+
+      .hero-copy {
+        max-width: 620px;
+      }
+
+      .hero-wordmark {
+        font-size: clamp(2.75rem, 7vw, 3.7rem);
+      }
+
+      .hero h1 {
+        font-size: clamp(2.55rem, 6.4vw, 3.6rem);
+      }
+
+      .search-preview {
+        justify-self: start;
+      }
+
+      .process-steps {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        row-gap: 38px;
+      }
+
+      .process-steps::before {
+        display: none;
+      }
+
+      .process-steps li {
+        padding-top: 0;
+      }
+
+      .step-number {
+        position: static;
+        margin-bottom: 14px;
+      }
+
+      .plans-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+      }
+
+      .plan-card {
+        min-height: 0;
+        padding: 25px 24px 22px;
+      }
+
+      .plan-description {
+        min-height: 0;
+      }
+
+      .plan-includes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 20px;
+      }
+
+      .plan-cta {
+        align-self: flex-start;
+        min-width: 195px;
+        margin-top: 0;
+      }
+    }
+
+    @media (max-width: 680px) {
+      html {
+        scroll-padding-top: 78px;
+      }
+
+      .container {
+        width: min(100% - 40px, 560px);
+      }
+
+      .site-header {
+        min-height: 69px;
+        gap: 10px;
+        padding: 12px 20px;
+      }
+
+      .header-brand {
+        gap: 7px;
+        font-size: 1.08rem;
+      }
+
+      .brand-symbol {
+        width: 26px;
+        height: 26px;
+      }
+
+      .header-cta {
+        display: none;
+      }
+
+      .hero-inner {
+        width: min(100% - 40px, 560px);
+        gap: 32px;
+        padding-top: 112px;
+        padding-bottom: 46px;
+      }
+
+      .hero-wordmark {
+        gap: 8px;
+        font-size: clamp(2.7rem, 10.9vw, 3.45rem);
+      }
+
+      .hero-wordmark svg {
+        width: 19px;
+        height: 19px;
+        margin-top: 6px;
+      }
+
+      .hero-kicker {
+        margin: 18px 0 11px;
+        font-size: 0.66rem;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.25rem, 9.5vw, 3.15rem);
+      }
+
+      .hero-intro {
+        margin-top: 15px;
+        font-size: 0.95rem;
+        line-height: 1.62;
+      }
+
+      .hero-actions {
+        gap: 9px;
+        margin-top: 21px;
+      }
+
+      .button {
+        min-height: 47px;
+        padding-inline: 14px;
+        font-size: 0.84rem;
+      }
+
+      .search-preview {
+        max-width: 100%;
+      }
+
+      .preview-chrome {
+        min-height: 33px;
+        grid-template-columns: 43px 1fr 66px;
+        padding-inline: 10px;
+      }
+
+      .preview-body {
+        padding: 15px 14px 16px;
+      }
+
+      .search-wordmark {
+        margin-bottom: 10px;
+        font-size: 1.16rem;
+      }
+
+      .search-listing {
+        grid-template-columns: 77px minmax(0, 1fr);
+        gap: 11px;
+        padding-top: 11px;
+      }
+
+      .listing-photo {
+        width: 77px;
+        height: 91px;
+      }
+
+      .listing-title {
+        font-size: 0.89rem;
+      }
+
+      .listing-description {
+        font-size: 0.63rem;
+      }
+
+      .listing-type,
+      .listing-links {
+        font-size: 0.62rem;
+      }
+
+      .services-section,
+      .plans-section,
+      .contact-section {
+        padding: 78px 0 82px;
+      }
+
+      .section-intro {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 33px;
+      }
+
+      .section-intro .section-kicker {
+        grid-column: 1;
+        margin-bottom: -3px;
+      }
+
+      .section-intro h2,
+      .process-heading h2,
+      .contact-heading h2 {
+        font-size: clamp(2.3rem, 9vw, 3.25rem);
+      }
+
+      .section-lead {
+        font-size: 0.95rem;
+      }
+
+      .audience-line {
+        font-size: 0.84rem;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-item {
+        min-height: 106px;
+        grid-template-columns: 29px minmax(0, 1fr) 18px;
+        gap: 9px;
+        padding: 18px 0 17px;
+      }
+
+      .service-item:hover {
+        padding-left: 2px;
+      }
+
+      .service-copy h3 {
+        font-size: 1.03rem;
+      }
+
+      .service-copy p {
+        font-size: 0.85rem;
+      }
+
+      .process-section {
+        padding: 79px 0 82px;
+      }
+
+      .process-heading {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 37px;
+      }
+
+      .process-heading .section-kicker {
+        grid-column: 1;
+        margin-bottom: 0;
+      }
+
+      .process-heading p {
+        font-size: 0.92rem;
+      }
+
+      .process-steps {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin-left: 8px;
+        padding-left: 20px;
+        border-left: 1px solid rgb(255 253 248 / 24%);
+      }
+
+      .process-steps li {
+        min-height: 103px;
+        padding: 0 0 25px 17px;
+      }
+
+      .step-number {
+        position: absolute;
+        top: -3px;
+        left: -36px;
+        width: 30px;
+        height: 30px;
+        margin: 0;
+      }
+
+      .process-steps h3 {
+        margin: 0 0 3px;
+        font-size: 1.34rem;
+      }
+
+      .process-steps p {
+        max-width: 320px;
+        font-size: 0.84rem;
+      }
+
+      .plans-heading {
+        margin-bottom: 30px;
+      }
+
+      .plans-heading h2 {
+        font-size: clamp(2.4rem, 9vw, 3.3rem);
+      }
+
+      .plans-heading p:last-child {
+        font-size: 0.92rem;
+      }
+
+      .plan-card {
+        padding: 23px 19px 19px;
+      }
+
+      .plan-includes {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .plan-card h3 {
+        font-size: 1.8rem;
+      }
+
+      .plan-includes li {
+        font-size: 0.84rem;
+      }
+
+      .first-story {
+        padding: 63px 0 66px;
+      }
+
+      .story-inner {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .story-inner h2 {
+        font-size: clamp(2.8rem, 11vw, 4rem);
+      }
+
+      .story-copy p {
+        font-size: 0.91rem;
+      }
+
+      .contact-heading {
+        margin-bottom: 33px;
+      }
+
+      .contact-heading > p:last-child {
+        font-size: 0.93rem;
+      }
+
+      .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 38px;
+      }
+
+      .faq-column h3,
+      .form-panel h3 {
+        font-size: 1.5rem;
+      }
+
+      .form-panel {
+        padding: 23px 18px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .footer-main,
+      .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .footer-main {
+        gap: 18px;
+        padding-bottom: 22px;
+      }
+
+      .footer-nav {
+        gap: 12px 17px;
+      }
+
+      .footer-bottom {
+        gap: 8px;
+      }
+
+      .floating-whatsapp {
+        right: 15px;
+        bottom: 14px;
+        width: 53px;
+        min-height: 53px;
+        padding: 0;
+      }
+
+      .floating-whatsapp span {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+      .header-cta { white-space: nowrap; }
+    .header-cta svg { width: 18px; height: 18px; flex: none; }
+    .service-copy h3 a { color: inherit; text-decoration: none; }
+    .service-copy h3 a:hover { text-decoration: underline; }
+      .site-header.is-scrolled { background: #fff; }
+    .brand-logo { display: block; height: 46px; width: auto; }
+    .footer-logo { display: block; width: min(300px, 100%); height: auto; padding: 8px 12px; background: #fff; border-radius: 10px; }
+    @media (max-width: 680px) { .brand-logo { height: 36px; } .header-cta { display: none; } }
+  </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "name": "BrajWebGro", "description": "Branding, website development, SEO and digital marketing firm serving Mathura and Vrindavan.", "telephone": "+91-7217222022", "email": "ajaysethitg@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Mathura", "addressRegion": "Uttar Pradesh", "addressCountry": "IN"}, "areaServed": [{"@type": "City", "name": "Mathura"}, {"@type": "City", "name": "Vrindavan"}], "knowsAbout": ["Branding", "Website development", "Local SEO", "Social media marketing", "Google Ads", "Meta Ads", "WhatsApp marketing"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is included in a free digital audit?", "acceptedAnswer": {"@type": "Answer", "text": "We look at how customers find you online, your website or social profiles and a few practical ways to make your digital presence clearer. We will talk through useful next steps with no obligation."}}, {"@type": "Question", "name": "How long does a new website take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the size of the website and the content you need. Once we understand your needs, we will agree on a realistic timeline before work begins."}}, {"@type": "Question", "name": "Do you work with businesses in Vrindavan too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. BrajWebGro serves local businesses in both Mathura and Vrindavan."}}, {"@type": "Question", "name": "Do I need to know about digital marketing?", "acceptedAnswer": {"@type": "Answer", "text": "No. We keep things in simple English, explain the options and help you choose a sensible place to start."}}]}]}</script>
+<meta property="og:site_name" content="BrajWebGro">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header is-scrolled" id="site-header">
+    <a class="header-brand" href="#top" aria-label="BrajWebGro home"><img src="logo.png" alt="BrajWebGro" class="brand-logo"></a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#services">What we do</a>
+      <a href="#process">How we work</a>
+      <a href="#plans">Plans</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+
+    <a class="header-cta" data-wa-message="Hi BrajWebGro, I'd like to talk about growing my business." href="https://wa.me/917217222022" target="_blank" rel="noopener noreferrer">
+      Let's talk
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-lines" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero-photo" src="https://images.pexels.com/photos/13369328/pexels-photo-13369328.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=1000&amp;w=2000&amp;q=82" alt="" fetchpriority="high" decoding="async">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-wordmark">
+            <span>BrajWebGro</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2m0-14.2L4.9 19.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" /><circle cx="12" cy="12" r="3.2" fill="currentColor" /></svg>
+          </div>
+          <p class="hero-kicker"><span class="kicker-dot"></span>Digital growth for Mathura and Vrindavan</p>
+          <h1 id="hero-title">Rooted in Braj.<br><em>Found everywhere.</em></h1>
+          <p class="hero-intro">We are a digital marketing agency for Mathura and Vrindavan. We help local businesses look trusted online, get found nearby and turn more searches into real conversations.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">
+              Get your free audit
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+            <a class="button button-secondary" data-wa-message="Hi BrajWebGro, I'd like to ask about digital marketing for my business in Mathura or Vrindavan." href="https://wa.me/917217222022" target="_blank" rel="noopener noreferrer">
+              WhatsApp us
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="search-preview" role="img" aria-label="Illustrative local search preview for a Poshak and Pooja shop in Mathura. The listing has a place for your business name, location, website and directions.">
+          <div class="preview-chrome">
+            <span class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>google.com / search</span>
+            <span class="preview-chrome-label">Search preview</span>
+          </div>
+          <div class="preview-body">
+            <div class="search-wordmark" aria-hidden="true"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div>
+            <div class="search-field">
+              <span>poshak and pooja shop in Mathura</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.7" stroke="currentColor" stroke-width="1.5" /><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+            </div>
+            <p class="result-context">Local results | Mathura, Uttar Pradesh</p>
+            <div class="search-listing">
+              <div class="listing-photo"><img src="https://images.pexels.com/photos/33276443/pexels-photo-33276443.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=240&amp;w=220&amp;q=78" alt="" decoding="async"></div>
+              <div class="listing-copy">
+                <p class="listing-label">Local business</p>
+                <p class="listing-title">Your business name</p>
+                <p class="listing-type">Poshak &amp; Pooja shop | Mathura</p>
+                <p class="listing-description">Products, location and an easy way for customers to reach you.</p>
+                <div class="listing-links"><span>Website</span><span>Directions</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-intro reveal">
+          <p class="section-kicker"><span class="kicker-dot"></span>Good work, built around your business</p>
+          <h2 id="services-title">Get seen. Get trusted.<br><em>Grow from here.</em></h2>
+          <p class="section-lead">From your first impression to the moment a customer gets in touch, we bring the important parts of your online presence together.</p>
+          <p class="audience-line">Made for <strong>Poshak and Pooja shops, hotels, dharamshalas, schools, coaching centres, temple trusts, restaurants, medical stores, mobile stores and sweet shops.</strong></p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-item reveal">
+            <span class="service-number">01</span>
+            <div class="service-copy"><h3><a href="services.html">Logo design and branding</a></h3><p>A clear name, logo and look that feels like your business.</p></div>
+            <svg class="service-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </article>
+          <article class="service-item reveal">
+            <span class="service-number">02</span>
+            <div class="service-copy"><h3><a href="website-development.html">Website design and development in Mathura</a></h3><p>Fast, mobile-first websites that make the next step clear.</p></div>
+            <svg class="service-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </article>
+          <article class="service-item reveal">
+            <span class="service-number">03</span>
+            <div class="service-copy"><h3><a href="seo.html">SEO services and Google My Business</a></h3><p>Help nearby people find the right information when they search.</p></div>
+            <svg class="service-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </article>
+          <article class="service-item reveal">
+            <span class="service-number">04</span>
+            <div class="service-copy"><h3><a href="digital-marketing.html">Social media</a></h3><p>Useful content and a consistent voice for your community.</p></div>
+            <svg class="service-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </article>
+          <article class="service-item reveal">
+            <span class="service-number">05</span>
+            <div class="service-copy"><h3><a href="digital-marketing.html">Google and Meta ads</a></h3><p>Campaigns shaped around the people you want to reach.</p></div>
+            <svg class="service-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </article>
+          <article class="service-item reveal">
+            <span class="service-number">06</span>
+            <div class="service-copy"><h3><a href="digital-marketing.html">WhatsApp marketing</a></h3><p>Make it easier to start conversations and stay in touch.</p></div>
+            <svg class="service-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </article>
+          <article class="service-item reveal">
+            <span class="service-number">07</span>
+            <div class="service-copy"><h3><a href="services.html">Photo and video shoots</a></h3><p>Show the people, products and place behind your business.</p></div>
+            <svg class="service-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="process-heading reveal">
+          <p class="section-kicker"><span class="kicker-dot"></span>How we work</p>
+          <h2 id="process-title">Simple steps.<br>A thoughtful way forward.</h2>
+          <p>We take time to understand your business, make a clear plan and keep improving as we learn what works.</p>
+        </div>
+        <ol class="process-steps">
+          <li class="reveal"><span class="step-number">01</span><h3>Listen</h3><p>We learn about your people, goals and day-to-day needs.</p></li>
+          <li class="reveal"><span class="step-number">02</span><h3>Position</h3><p>We find a clear way to tell your story and stand out locally.</p></li>
+          <li class="reveal"><span class="step-number">03</span><h3>Design</h3><p>We shape your brand and digital experience around real customers.</p></li>
+          <li class="reveal"><span class="step-number">04</span><h3>Launch</h3><p>We put your new work out into the world, ready to be found.</p></li>
+          <li class="reveal"><span class="step-number">05</span><h3>Improve</h3><p>We review what people respond to and plan the next step.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="plans-section" id="plans" aria-labelledby="plans-title">
+      <div class="container">
+        <div class="plans-heading reveal">
+          <p class="section-kicker"><span class="kicker-dot"></span>Ways to get started</p>
+          <h2 id="plans-title">A good fit for where you are.</h2>
+          <p>Start with the essentials or bring more of your digital presence together. Every quote is shaped around your business.</p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card reveal">
+            <p class="plan-eyebrow">The essentials</p>
+            <h3>Starter</h3>
+            <p class="plan-description">A clear, professional place to begin.</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-includes">
+              <li>Brand starter kit with logo and colours</li>
+              <li>Mobile-first one-page website</li>
+              <li>Local SEO and Google Business Profile setup</li>
+              <li>WhatsApp click-to-chat link</li>
+            </ul>
+            <a class="plan-cta" data-wa-message="Hi BrajWebGro, I'd like a quote for the Starter package." href="https://wa.me/917217222022" target="_blank" rel="noopener noreferrer">
+              <span>Request a quote</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+          </article>
+
+          <article class="plan-card reveal">
+            <p class="plan-eyebrow">Build your presence</p>
+            <h3>Growth</h3>
+            <p class="plan-description">For businesses ready to reach more people.</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-includes">
+              <li>Everything in Starter</li>
+              <li>Website with up to five key pages</li>
+              <li>Local SEO and search-friendly content</li>
+              <li>Social media setup and content support</li>
+              <li>Google and Meta campaign setup</li>
+            </ul>
+            <a class="plan-cta" data-wa-message="Hi BrajWebGro, I'd like a quote for the Growth package." href="https://wa.me/917217222022" target="_blank" rel="noopener noreferrer">
+              <span>Request a quote</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+          </article>
+
+          <article class="plan-card reveal">
+            <p class="plan-eyebrow">A fuller partnership</p>
+            <h3>Premium</h3>
+            <p class="plan-description">Connected branding, marketing and ongoing support.</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-includes">
+              <li>Everything in Growth</li>
+              <li>Custom multi-page website and ongoing SEO</li>
+              <li>Google and Meta campaign management</li>
+              <li>WhatsApp marketing support</li>
+              <li>On-location photo and video shoots</li>
+            </ul>
+            <a class="plan-cta" data-wa-message="Hi BrajWebGro, I'd like a quote for the Premium package." href="https://wa.me/917217222022" target="_blank" rel="noopener noreferrer">
+              <span>Request a quote</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+          </article>
+        </div>
+        <p class="plans-note">Tell us what you need and we will put together a clear, no-pressure quote. Ad spend is quoted separately if your plan includes paid campaigns.</p>
+      </div>
+    </section>
+
+    <section class="first-story" aria-labelledby="story-title">
+      <div class="container story-inner">
+        <div class="reveal">
+          <p class="section-kicker"><span class="kicker-dot"></span>A note on honest work</p>
+          <h2 id="story-title">Be our first success story.</h2>
+        </div>
+        <div class="story-copy reveal">
+          <p>We are building BrajWebGro one real partnership at a time. We will never invent reviews. If we work together, we will invite you to share honest feedback in your own words.</p>
+          <a class="story-cta" data-wa-message="Hi BrajWebGro, I'd like to talk about becoming your first success story." href="https://wa.me/917217222022" target="_blank" rel="noopener noreferrer">
+            Start a conversation
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-heading reveal">
+          <p class="section-kicker"><span class="kicker-dot"></span>Questions and first steps</p>
+          <h2 id="contact-title">Make your next move a clear one.</h2>
+          <p>Ask us anything or tell us a little about your business. We will take it from there, together.</p>
+        </div>
+
+        <div class="contact-layout">
+          <aside class="faq-column reveal" id="faq" aria-labelledby="faq-title">
+            <h3 id="faq-title">A few common questions</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>What is included in a free digital audit?<span class="faq-symbol" aria-hidden="true">+</span></summary>
+                <p>We look at how customers find you online, your website or social profiles and a few practical ways to make your digital presence clearer. We will talk through useful next steps with no obligation.</p>
+              </details>
+              <details class="faq-item">
+                <summary>How long does a new website take?<span class="faq-symbol" aria-hidden="true">+</span></summary>
+                <p>It depends on the size of the website and the content you need. Once we understand your needs, we will agree on a realistic timeline before work begins.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Do you work with businesses in Vrindavan too?<span class="faq-symbol" aria-hidden="true">+</span></summary>
+                <p>Yes. BrajWebGro serves local businesses in both Mathura and Vrindavan.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Do I need to know about digital marketing?<span class="faq-symbol" aria-hidden="true">+</span></summary>
+                <p>No. We keep things in simple English, explain the options and help you choose a sensible place to start.</p>
+              </details>
+            </div>
+            <div class="contact-direct">
+              <p class="contact-direct-label">Prefer to get in touch directly?</p>
+              <a href="tel:+917217222022">+91 72172 22022</a>
+              <a href="mailto:ajaysethitg@gmail.com">ajaysethitg@gmail.com</a>
+            </div>
+          </aside>
+
+          <div class="form-panel reveal">
+            <h3>Request your free digital audit</h3>
+            <p>Share a few details and we will open a message in WhatsApp for you to review.</p>
+            <form id="audit-form">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-name">Your name</label>
+                  <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+                </div>
+                <div class="form-field">
+                  <label for="business-name">Business name</label>
+                  <input id="business-name" name="business" type="text" autocomplete="organization" placeholder="Your business" required>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="business-type">Business type</label>
+                <select id="business-type" name="businessType" required>
+                  <option value="" disabled selected>Select your business type</option>
+                  <option>Poshak shop</option>
+                  <option>Pooja shop</option>
+                  <option>Hotel</option>
+                  <option>Dharamshala</option>
+                  <option>School</option>
+                  <option>Coaching centre</option>
+                  <option>Temple trust</option>
+                  <option>Restaurant</option>
+                  <option>Medical store</option>
+                  <option>Mobile store</option>
+                  <option>Sweet shop</option>
+                  <option>Other local business</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="audit-needs">What would you like help with?</label>
+                <textarea id="audit-needs" name="needs" placeholder="A website, local search, social media or something else?"></textarea>
+              </div>
+              <p class="form-hint">Your message opens in WhatsApp. You can check and edit it before sending.</p>
+              <button class="form-submit" type="submit">
+                Continue to WhatsApp
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </button>
+              <p class="form-status" id="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="footer-brand" href="#top" aria-label="BrajWebGro home"><img src="logo-full.png" alt="BrajWebGro: website development, SEO, digital marketing" class="footer-logo"></a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#services">What we do</a>
+          <a href="#process">How we work</a>
+          <a href="#plans">Plans</a>
+          <a href="#contact">Contact</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="industries.html">Industries</a>
+          <a href="blog.html">Blog</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> BrajWebGro. Made for Mathura and Vrindavan.</p>
+        <p>Branding, websites and digital marketing for Braj.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" data-wa-message="Hi BrajWebGro, I'd like to talk about my business." href="https://wa.me/917217222022" target="_blank" rel="noopener noreferrer" aria-label="Chat with BrajWebGro on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19.1 4.9A9.8 9.8 0 0 0 3.7 16.7L2.5 21l4.4-1.2A9.8 9.8 0 0 0 19.1 4.9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" /><path d="M8.2 7.7c-.2-.4-.4-.4-.7-.4h-.6c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.5c.1.2 1.7 2.7 4.2 3.7 2.1.9 2.5.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.4l-1.6-.8c-.2-.1-.4-.1-.6.2-.2.3-.7.8-.9 1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.3-.8-.7-1.3-1.6-1.5-1.9-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.7-1.6Z" fill="currentColor" /></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    (() => {
+      const whatsappNumber = "917217222022";
+      const header = document.getElementById("site-header");
+      const menuButton = document.querySelector(".menu-toggle");
+      const navigation = document.getElementById("site-nav");
+
+      document.querySelectorAll("[data-wa-message]").forEach((link) => {
+        const message = link.getAttribute("data-wa-message");
+        link.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      });
+
+      const closeMenu = () => {
+        header.classList.remove("nav-open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation");
+      };
+
+      menuButton.addEventListener("click", () => {
+        const isOpen = header.classList.toggle("nav-open");
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        menuButton.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      });
+
+      navigation.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeMenu();
+      });
+
+      const updateHeader = () => header.classList.add("is-scrolled");
+      updateHeader();
+      window.addEventListener("scroll", updateHeader, { passive: true });
+
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduceMotion && "IntersectionObserver" in window) {
+        document.documentElement.classList.add("motion-ready");
+        const observer = new IntersectionObserver((entries, activeObserver) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              activeObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+
+        document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+      }
+
+      const auditForm = document.getElementById("audit-form");
+      const formStatus = document.getElementById("form-status");
+      auditForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!auditForm.reportValidity()) return;
+
+        const formData = new FormData(auditForm);
+        const name = formData.get("name").toString().trim();
+        const business = formData.get("business").toString().trim();
+        const businessType = formData.get("businessType").toString().trim();
+        const needs = formData.get("needs").toString().trim() || "I would like a free digital audit.";
+        const message = [
+          "Hi BrajWebGro, I would like to request a free digital audit.",
+          `Name: ${name}`,
+          `Business: ${business}`,
+          `Business type: ${businessType}`,
+          `How you can help: ${needs}`
+        ].join("\n");
+        const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+        const whatsappWindow = window.open(whatsappUrl, "_blank");
+
+        if (whatsappWindow) {
+          whatsappWindow.opener = null;
+          formStatus.textContent = "WhatsApp is open with your message ready to review.";
+        } else {
+          window.location.href = whatsappUrl;
+        }
+      });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
