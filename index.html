@@ -1927,6 +1927,12 @@
     .brand-logo { display: block; height: 46px; width: auto; }
     .footer-logo { display: block; width: min(300px, 100%); height: auto; padding: 8px 12px; background: #fff; border-radius: 10px; }
     @media (max-width: 680px) { .brand-logo { height: 36px; } .header-cta { display: none; } }
+      .listing-icon { display: flex; align-items: center; justify-content: center; font-size: 2.6rem; }
+    .search-preview { cursor: pointer; }
+    .search-field span, .search-listing { transition: opacity 300ms ease; }
+    .search-preview.swap .search-field span, .search-preview.swap .search-listing { opacity: 0; }
+    .listing-description { min-height: 3.4em; }
+    @media (prefers-reduced-motion: reduce) { .search-field span, .search-listing { transition: none; } }
   </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "name": "BrajWebGro", "description": "Branding, website development, SEO and digital marketing firm serving Mathura and Vrindavan.", "telephone": "+91-7217222022", "email": "ajaysethitg@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Mathura", "addressRegion": "Uttar Pradesh", "addressCountry": "IN"}, "areaServed": [{"@type": "City", "name": "Mathura"}, {"@type": "City", "name": "Vrindavan"}], "knowsAbout": ["Branding", "Website development", "Local SEO", "Social media marketing", "Google Ads", "Meta Ads", "WhatsApp marketing"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is included in a free digital audit?", "acceptedAnswer": {"@type": "Answer", "text": "We look at how customers find you online, your website or social profiles and a few practical ways to make your digital presence clearer. We will talk through useful next steps with no obligation."}}, {"@type": "Question", "name": "How long does a new website take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the size of the website and the content you need. Once we understand your needs, we will agree on a realistic timeline before work begins."}}, {"@type": "Question", "name": "Do you work with businesses in Vrindavan too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. BrajWebGro serves local businesses in both Mathura and Vrindavan."}}, {"@type": "Question", "name": "Do I need to know about digital marketing?", "acceptedAnswer": {"@type": "Answer", "text": "No. We keep things in simple English, explain the options and help you choose a sensible place to start."}}]}]}</script>
 <meta property="og:site_name" content="BrajWebGro">
@@ -1978,7 +1984,7 @@
           </div>
         </div>
 
-        <div class="search-preview" role="img" aria-label="Illustrative local search preview for a Poshak and Pooja shop in Mathura. The listing has a place for your business name, location, website and directions.">
+        <div class="search-preview" role="img" aria-label="Example local search preview that cycles through different kinds of businesses in Mathura and Vrindavan.">
           <div class="preview-chrome">
             <span class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></span>
             <span>google.com / search</span>
@@ -1992,7 +1998,7 @@
             </div>
             <p class="result-context">Local results | Mathura, Uttar Pradesh</p>
             <div class="search-listing">
-              <div class="listing-photo"><img src="https://images.pexels.com/photos/33276443/pexels-photo-33276443.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=240&amp;w=220&amp;q=78" alt="" decoding="async"></div>
+              <div class="listing-photo listing-icon" aria-hidden="true">🛍️</div>
               <div class="listing-copy">
                 <p class="listing-label">Local business</p>
                 <p class="listing-title">Your business name</p>
@@ -2343,5 +2349,39 @@
       document.getElementById("year").textContent = new Date().getFullYear();
     })();
   </script>
+<script>
+(() => {
+  const card = document.querySelector('.search-preview');
+  const list = [
+    ['🛍️','poshak and pooja shop in Mathura','Poshak & Pooja shop | Mathura','Products, location and an easy way for customers to reach you.'],
+    ['🏨','hotel near temple in Vrindavan','Hotel | Vrindavan','Rooms, location and booking enquiries in one place.'],
+    ['🛕','dharamshala in Vrindavan','Dharamshala | Vrindavan','Stay details, directions and a number to call.'],
+    ['🏫','best school in Mathura','School | Mathura','Admissions, notices and achievements for parents to see.'],
+    ['📚','coaching centre near me','Coaching centre | Mathura','Courses, batch timings and admission enquiries.'],
+    ['🍬','peda sweet shop in Mathura','Sweet shop | Mathura','Your specialities, photos and directions to the shop.'],
+    ['🍽️','pure veg restaurant in Vrindavan','Restaurant | Vrindavan','Menu, timings and an easy way to find your table.'],
+    ['💊','medical store near me','Medical store | Mathura','Timings, location and a quick call button.'],
+    ['📱','mobile shop in Mathura','Mobile store | Mathura','Products, offers and WhatsApp enquiries.'],
+    ['🪔','temple trust in Vrindavan','Temple trust | Vrindavan','Darshan timings, events and seva information.']
+  ];
+  const q = card.querySelector('.search-field span');
+  const icon = card.querySelector('.listing-icon');
+  const type = card.querySelector('.listing-type');
+  const desc = card.querySelector('.listing-description');
+  const place = card.querySelector('.result-context');
+  let i = 0, paused = false;
+  card.addEventListener('click', () => { paused = !paused; });
+  setInterval(() => {
+    if (paused || document.hidden) return;
+    card.classList.add('swap');
+    setTimeout(() => {
+      i = (i + 1) % list.length;
+      [icon.textContent, q.textContent, type.textContent, desc.textContent] = list[i];
+      place.textContent = 'Local results | ' + type.textContent.split('| ')[1] + ', Uttar Pradesh';
+      card.classList.remove('swap');
+    }, 300);
+  }, 2800);
+})();
+</script>
 </body>
 </html>
